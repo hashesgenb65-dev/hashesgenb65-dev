@@ -68,8 +68,8 @@ I test things until they break, then write clear reports on why. 4+ years across
 <img src="./divider.svg" alt="" width="100%"/>
 
 ### 📫 Reach me
-- GitHub: [@hashesgenb65-dev](https://github.com/hashesgenb65-dev)
-- Discord: **hashes00**
-- Email: [hashesgenb65@gmail.com](mailto:hashesgenb65@gmail.com)
+- [GitHub]:(https://github.com/hashesgenb65-dev)
+- [Discord]: (https://discord.gg/ywCMkZVn)
+- [Email]: (mailto:hashesgenb65@gmail.com)
 
 <img src="./footer.svg" alt="" width="100%"/>
