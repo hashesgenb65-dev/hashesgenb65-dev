@@ -25,7 +25,7 @@
 <img src="./divider.svg" alt="" width="100%"/>
 
 ### 👋 About me
-I am an engineer who likes testing things until they break, then write clear reports on why. 4+ years across software testing, AI model evaluation, software development and security research. I automate workflows with Python and SQL across Windows, Linux and AWS, and I like tools that explain failures in plain English.
+I am an **engineer** who likes testing things until they break, then write clear reports on why and how. 4+ years across software testing, AI model evaluation, software development and security research. I automate workflows with Python and SQL across Windows, Linux and AWS, and I like tools that explain failures in plain English.
 
 <img src="./divider.svg" alt="" width="100%"/>
 
@@ -33,7 +33,7 @@ I am an engineer who likes testing things until they break, then write clear rep
 
 - **🧪 AI Model Evaluation**
   
-‎Evaluating AI model outputs for accuracy, quality, and instruction-following to help improve reliability and performance.
+**‎Evaluating** AI model outputs for accuracy, quality, and instructions following to help improve reliability and performance.
 
 - **🛡️ Security Research & Vulnerability**
   
@@ -45,11 +45,11 @@ I am an engineer who likes testing things until they break, then write clear rep
 ‎
 - **💻 Developing Software & Applications**
   
-‎Designing and building modern software and applications from web apps to desktop tools and system-level projects. Focused on clean code, performance, and real-world usability.
+**‎Designing** and **building** modern software and applications from web apps to desktop tools and system-level projects. Focused on clean code, performance, and real-world usability.
 
 - ‎**🤝 Open to Work**
   
-‎Open to remote, freelance, full-time, and part-time opportunities. Let's build something great together.
+**‎Open to remote**, freelance, full-time, and part-time opportunities. Let's build something great together.
 
 <img src="./divider.svg" alt="" width="100%"/>
 
