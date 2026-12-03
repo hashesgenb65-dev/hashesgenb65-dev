@@ -63,13 +63,13 @@ I test things until they break, then write clear reports on why. 4+ years across
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
 </p>
 
-**Focus areas:** AI model evaluation · Functional &amp; Regression testing · Network &amp; Web security · Web development · Data & AI Engineering · Cybersecurity & Quality Engineering · Vulnerability assessment & penetration testing  · Data pipelines & ETL
+**Focus areas:** AI model evaluation · Functional &amp; Regression testing · Network &amp; Web security · Web development · Cybersecurity & Quality Engineering · Vulnerability assessment & penetration testing
 
 <img src="./divider.svg" alt="" width="100%"/>
 
 ### 📫 Reach me
-- [GitHub](https://github.com/hashesgenb65-dev)
-- [Discord](https://discord.gg/ywCMkZVn)
 - [Email](mailto:hashesgenb65@gmail.com)
+  
+- [Discord](https://discord.gg/ywCMkZVn)
 
 <img src="./footer.svg" alt="" width="100%"/>
