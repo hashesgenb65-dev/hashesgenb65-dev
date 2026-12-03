@@ -31,25 +31,24 @@ I am an engineer who likes testing things until they break, then write clear rep
 
 ### 💻 What I'm up to
 
-
 - **🧪 AI Model Evaluation**
-
+  
 ‎Evaluating AI model outputs for accuracy, quality, and instruction-following to help improve reliability and performance.
 
 - **🛡️ Security Research & Vulnerability**
-
+  
 ‎Responsible disclosure of security vulnerabilities. **21 reports accepted, 15 fixed** via GitHub Security Advisories.
 
 - **🧠 Open Source Development**
-
+  
 ‎Actively contributing to [**zanop-kernel**](https://github.com/Zanop-Technologies/zanop-kernel) and [**zanop-desktop-os**](https://github.com/Zanop-Technologies/zanop-desktop-os) building core system components and desktop OS experiences.
 ‎
 - **💻 Developing Software & Applications**
-
+  
 ‎Designing and building modern software and applications from web apps to desktop tools and system-level projects. Focused on clean code, performance, and real-world usability.
 
 - ‎**🤝 Open to Work**
-
+  
 ‎Open to remote, freelance, full-time, and part-time opportunities. Let's build something great together.
 
 <img src="./divider.svg" alt="" width="100%"/>
