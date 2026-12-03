@@ -11,19 +11,31 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Zanop--Technologies-contributor-7b2ff7?style=for-the-badge" alt="Zanop contributor"/>
   <img src="https://img.shields.io/badge/open%20to-remote%20work-00e5ff?style=for-the-badge&labelColor=0f0c29" alt="open to remote work"/>
-  <img src="https://img.shields.io/github/followers/hashesgenb65-dev?style=for-the-badge&color=ff2e93&labelColor=0f0c29" alt="followers"/>
+  <img src="https://img.shields.io/badge/security%20researcher-21%20reports%20accepted-ff2e93?style=for-the-badge&labelColor=0f0c29" alt="security researcher, 21 reports accepted"/>
 </p>
 
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./terminal-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./terminal-light.svg">
+    <img src="./terminal-dark.svg" alt="Terminal: whoami, hashes, software engineer, QA, AI evaluation, security research, open to remote work" width="100%"/>
+  </picture>
+</p>
+
+<img src="./divider.svg" alt="" width="100%"/>
 
 ### 👋 About me
 I test things until they break, then write clear reports on why. 4+ years across software testing, AI model evaluation, technical support and security research. I automate workflows with Python and SQL across Windows, Linux and AWS, and I like tools that explain failures in plain English.
+
+<img src="./divider.svg" alt="" width="100%"/>
 
 ### 🔭 What I'm up to
 - 🧪 Evaluating AI model outputs for accuracy and instruction-following
 - 🛡️ Vulnerability disclosure: **21 reports accepted, 15 fixed** on GitHub security advisories
 - 🧠 Contributing to **zanop-kernel** and **zanop-desktop-os**
 - 🤝 Open to remote, freelance, full-time and part-time work
+
+<img src="./divider.svg" alt="" width="100%"/>
 
 ### 🚀 Projects
 | Project | What it does |
@@ -33,6 +45,8 @@ I test things until they break, then write clear reports on why. 4+ years across
 | [**ai-eval-harness**](https://github.com/hashesgenb65-dev/ai-eval-harness) | Scores AI responses on accuracy, format, length, forbidden content and consistency; produces failure-tagged reports (26 unit tests) |
 | **Net Diagnostics** | CLI that checks DNS, ports, latency, HTTP and TLS, and explains failures in plain English (33 tests). Python |
 | [**sql-data-analysis**](https://github.com/hashesgenb65-dev/sql-data-analysis) | 10 SQL queries (CTEs, window functions, SLA analysis) on a synthetic IT help-desk dataset, with data-quality checks and 24 tests |
+
+<img src="./divider.svg" alt="" width="100%"/>
 
 ### 🛠️ Toolbox
 <p>
@@ -51,11 +65,23 @@ I test things until they break, then write clear reports on why. 4+ years across
 
 **Focus areas:** AI model evaluation · functional &amp; regression testing · test automation · network &amp; web security · technical support
 
+<img src="./divider.svg" alt="" width="100%"/>
+
 ### 📊 Stats
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=hashesgenb65-dev&show_icons=true&theme=radical&hide_border=true" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hashesgenb65-dev&layout=compact&theme=radical&hide_border=true" alt="Top languages"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=hashesgenb65-dev&show_icons=true&theme=radical&hide_border=true">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=hashesgenb65-dev&show_icons=true&theme=default&hide_border=true">
+    <img height="170" src="https://github-readme-stats.vercel.app/api?username=hashesgenb65-dev&show_icons=true&theme=radical&hide_border=true" alt="GitHub stats"/>
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=hashesgenb65-dev&layout=compact&theme=radical&hide_border=true">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=hashesgenb65-dev&layout=compact&theme=default&hide_border=true">
+    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hashesgenb65-dev&layout=compact&theme=radical&hide_border=true" alt="Top languages"/>
+  </picture>
 </p>
+
+<img src="./divider.svg" alt="" width="100%"/>
 
 ### 📫 Reach me
 - GitHub: [@hashesgenb65-dev](https://github.com/hashesgenb65-dev)
