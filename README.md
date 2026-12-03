@@ -5,7 +5,7 @@
 <h3 align="center">⚡ Hi, I'm hashes ⚡</h3>
 
 <p align="center">
-  Software engineer · QA &amp; AI evaluation · Python · Security researcher
+  Software engineer · QA &amp; AI evaluation · Security researcher
 </p>
 
 <p align="center">
