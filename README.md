@@ -67,22 +67,6 @@ I test things until they break, then write clear reports on why. 4+ years across
 
 <img src="./divider.svg" alt="" width="100%"/>
 
-### 📊 Stats
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=hashesgenb65-dev&show_icons=true&theme=radical&hide_border=true">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=hashesgenb65-dev&show_icons=true&theme=default&hide_border=true">
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=hashesgenb65-dev&show_icons=true&theme=radical&hide_border=true" alt="GitHub stats"/>
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=hashesgenb65-dev&layout=compact&theme=radical&hide_border=true">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=hashesgenb65-dev&layout=compact&theme=default&hide_border=true">
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hashesgenb65-dev&layout=compact&theme=radical&hide_border=true" alt="Top languages"/>
-  </picture>
-</p>
-
-<img src="./divider.svg" alt="" width="100%"/>
-
 ### 📫 Reach me
 - GitHub: [@hashesgenb65-dev](https://github.com/hashesgenb65-dev)
 - Discord: **hashes00**
