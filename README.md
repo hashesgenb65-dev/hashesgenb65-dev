@@ -25,7 +25,7 @@
 <img src="./divider.svg" alt="" width="100%"/>
 
 ### 👋 About me
-I am an engineer who likes testing things until they break, then write clear reports on why. 4+ years across software testing, AI model evaluation, technical support and security research. I automate workflows with Python and SQL across Windows, Linux and AWS, and I like tools that explain failures in plain English.
+I am an engineer who likes testing things until they break, then write clear reports on why. 4+ years across software testing, AI model evaluation, software development and security research. I automate workflows with Python and SQL across Windows, Linux and AWS, and I like tools that explain failures in plain English.
 
 <img src="./divider.svg" alt="" width="100%"/>
 
