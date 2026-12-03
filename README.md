@@ -25,15 +25,32 @@
 <img src="./divider.svg" alt="" width="100%"/>
 
 ### 👋 About me
-I test things until they break, then write clear reports on why. 4+ years across software testing, AI model evaluation, technical support and security research. I automate workflows with Python and SQL across Windows, Linux and AWS, and I like tools that explain failures in plain English.
+I am an engineer who likes testing things until they break, then write clear reports on why. 4+ years across software testing, AI model evaluation, technical support and security research. I automate workflows with Python and SQL across Windows, Linux and AWS, and I like tools that explain failures in plain English.
 
 <img src="./divider.svg" alt="" width="100%"/>
 
 ### 🔭 What I'm up to
-- 🧪 Evaluating AI model outputs for accuracy and instruction-following
-- 🛡️ Vulnerability disclosure: **21 reports accepted, 15 fixed** on GitHub security advisories
-- 🧠 Contributing to **zanop-kernel** and **zanop-desktop-os**
-- 🤝 Open to remote, freelance, full-time and part-time work
+
+- **🧪 AI Model Evaluation**
+‎
+‎Evaluating AI model outputs for accuracy, quality, and instruction-following to help improve reliability and performance.
+
+- **🛡️ Security Research & Vulnerability Disclosure**
+‎
+‎Responsible disclosure of security vulnerabilities. **21 reports accepted, 15 fixed** via GitHub Security Advisories.
+
+- **🧠 Open Source Development**
+‎
+‎Actively contributing to [**zanop-kernel**](https://github.com/Zanop-Technologies/zanop-kernel) and [**zanop-desktop-os**](https://github.com/Zanop-Technologies/zanop-desktop-os) building core system components and desktop OS experiences.
+‎
+
+- **💻 Developing Software & Applications**
+‎
+‎Designing and building modern software and applications from web apps to desktop tools and system-level projects. Focused on clean code, performance, and real-world usability.
+
+- ‎**🤝 Open to Work**
+
+‎Open to remote, freelance, full-time, and part-time opportunities. Let's build something great together.
 
 <img src="./divider.svg" alt="" width="100%"/>
 
