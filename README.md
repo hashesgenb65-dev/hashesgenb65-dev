@@ -63,7 +63,7 @@ I test things until they break, then write clear reports on why. 4+ years across
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
 </p>
 
-**Focus areas:** AI model evaluation · functional &amp; regression testing · test automation · network &amp; web security · technical support
+**Focus areas:** AI model evaluation · Functional &amp; Regression testing · Test automation · Network &amp; Web security · Web development
 
 <img src="./divider.svg" alt="" width="100%"/>
 
