@@ -15,6 +15,10 @@
 </p>
 
 <p align="center">
+  <img src="./ticker.svg" alt="Python, TypeScript, JavaScript, C++, SQL, pytest, Vitest, GitHub Actions, AWS, Linux, Git, TCP/IP, DNS, TLS" width="100%"/>
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./terminal-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./terminal-light.svg">
@@ -25,31 +29,21 @@
 <img src="./divider.svg" alt="" width="100%"/>
 
 ### 👋 About me
-I am an **engineer** who likes testing things until they break, then write clear reports on why and how. 4+ years across software testing, AI model evaluation, software development and security research. I automate workflows with Python and SQL across Windows, Linux and AWS, and I like tools that explain failures in plain English.
+I am an **engineer** who likes testing things until they break, then writing clear reports on why and how. 4+ years across software testing, AI model evaluation, software development and security research. I automate workflows with Python and SQL across Windows, Linux and AWS, and I like tools that explain failures in plain English.
 
 <img src="./divider.svg" alt="" width="100%"/>
 
 ### 💻 What I'm up to
 
-- **🧪 AI Model Evaluation**
-  
-**‎Evaluating** AI model outputs for accuracy, quality, and instructions following to help improve reliability and performance.
+- **🧪 AI Model Evaluation:** **Evaluating** AI model outputs for accuracy, quality, and instruction-following to help improve reliability and performance.
+- **🛡️ Security Research & Vulnerability:** Responsible disclosure of security vulnerabilities. **21 reports accepted, 15 fixed** via GitHub Security Advisories.
+- **🧠 Open Source Development:** Actively contributing to [**zanop-kernel**](https://github.com/Zanop-Technologies/zanop-kernel) and [**zanop-desktop-os**](https://github.com/Zanop-Technologies/zanop-desktop-os) building core system components and desktop OS experiences.
+- **💻 Developing Software & Applications:** **Designing** and **building** modern software and applications from web apps to desktop tools and system-level projects. Focused on clean code, performance, and real-world usability.
+- **🤝 Open to Work:** **Open to remote**, freelance, full-time, and part-time opportunities. Let's build something great together.
 
-- **🛡️ Security Research & Vulnerability**
-  
-‎Responsible disclosure of security vulnerabilities. **21 reports accepted, 15 fixed** via GitHub Security Advisories.
-
-- **🧠 Open Source Development**
-  
-‎Actively contributing to [**zanop-kernel**](https://github.com/Zanop-Technologies/zanop-kernel) and [**zanop-desktop-os**](https://github.com/Zanop-Technologies/zanop-desktop-os) building core system components and desktop OS experiences.
-‎
-- **💻 Developing Software & Applications**
-  
-**‎Designing** and **building** modern software and applications from web apps to desktop tools and system-level projects. Focused on clean code, performance, and real-world usability.
-
-- ‎**🤝 Open to Work**
-  
-**‎Open to remote**, freelance, full-time, and part-time opportunities. Let's build something great together.
+<p align="center">
+  <img src="./security.svg" alt="Security research: 21 reports accepted, 15 fixed, via GitHub Security Advisories" width="100%"/>
+</p>
 
 <img src="./divider.svg" alt="" width="100%"/>
 
@@ -79,7 +73,10 @@ I am an **engineer** who likes testing things until they break, then write clear
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
 </p>
 
-**Focus areas:** AI model evaluation · Functional &amp; Regression testing · Network &amp; Web security · Web development · Cybersecurity & Quality Engineering · Vulnerability assessment & penetration testing
+### 🎯 Focus areas
+<p align="center">
+  <img src="./skills.svg" alt="Focus areas: AI model evaluation, functional and regression testing, network and web security, web development, cybersecurity and quality engineering, vulnerability assessment and penetration testing" width="100%"/>
+</p>
 
 <img src="./divider.svg" alt="" width="100%"/>
 
