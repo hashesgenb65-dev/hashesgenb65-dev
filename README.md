@@ -11,7 +11,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Zanop--Technologies-contributor-7b2ff7?style=for-the-badge" alt="Zanop contributor"/>
   <img src="https://img.shields.io/badge/open%20to-remote%20work-00e5ff?style=for-the-badge&labelColor=0f0c29" alt="open to remote work"/>
-  <img src="https://img.shields.io/badge/security%20researcher-21%20reports%20accepted-ff2e93?style=for-the-badge&labelColor=0f0c29" alt="security researcher, 21 reports accepted"/>
+  <img src="https://img.shields.io/badge/security%20researcher-108%20reports%20accepted-ff2e93?style=for-the-badge&labelColor=0f0c29" alt="security researcher, 108 reports accepted"/>
 </p>
 
 <p align="center">
@@ -19,46 +19,51 @@
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./terminal-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./terminal-light.svg">
-    <img src="./terminal-dark.svg" alt="Terminal: whoami, hashes, software engineer, QA, AI evaluation, security research, open to remote work" width="100%"/>
-  </picture>
+  <img src="./editor.svg" alt="hashes.py: a Python class describing hashes, a software engineer, AI quality and QA specialist and security researcher with 108 accepted reports, 200+ vulnerabilities reported and 55 fixes, open to work" width="100%"/>
 </p>
 
 <img src="./divider.svg" alt="" width="100%"/>
 
-### 👋 About me
+### 👋 `about`
 I am an **engineer** who likes testing things until they break, then writing clear reports on why and how. 4+ years across software testing, AI model evaluation, software development and security research. I automate workflows with Python and SQL across Windows, Linux and AWS, and I like tools that explain failures in plain English.
 
+```yaml
+now:
+  - Evaluating AI model outputs for accuracy and instruction-following
+  - Hunting vulnerabilities: 108 accepted, 200+ reported, 55 fixes and counting
+  - Contributing to zanop-kernel and zanop-desktop-os
+  - Building AI evaluation tooling, API test suites and distributed systems
+open_to: [remote, freelance, full-time, part-time]
+```
+
 <img src="./divider.svg" alt="" width="100%"/>
 
-### 💻 What I'm up to
-
-- **🧪 AI Model Evaluation:** **Evaluating** AI model outputs for accuracy, quality, and instruction-following to help improve reliability and performance.
-- **🛡️ Security Research & Vulnerability:** Responsible disclosure of security vulnerabilities. **21 reports accepted, 15 fixed** via GitHub Security Advisories.
-- **🧠 Open Source Development:** Actively contributing to [**zanop-kernel**](https://github.com/Zanop-Technologies/zanop-kernel) and [**zanop-desktop-os**](https://github.com/Zanop-Technologies/zanop-desktop-os) building core system components and desktop OS experiences.
-- **💻 Developing Software & Applications:** **Designing** and **building** modern software and applications from web apps to desktop tools and system-level projects. Focused on clean code, performance, and real-world usability.
-- **🤝 Open to Work:** **Open to remote**, freelance, full-time, and part-time opportunities. Let's build something great together.
-
+### 🛡️ `security.stats`
 <p align="center">
-  <img src="./security.svg" alt="Security research: 21 reports accepted, 15 fixed, via GitHub Security Advisories" width="100%"/>
+  <img src="./security.svg" alt="Vulnerability disclosure since 2022: 200+ vulnerabilities reported, 108 accepted, 55 fixes. Accepted by severity: 13 critical, 19 high, 29 medium, 47 low. Across bug bounty platforms, GitHub advisories and private programs." width="100%"/>
 </p>
 
-<img src="./divider.svg" alt="" width="100%"/>
-
-### 🚀 Projects
-| Project | What it does |
-|---|---|
-| [**nexuspulse-core**](https://github.com/hashesgenb65-dev/nexuspulse-core) | Real-time telemetry and anomaly-detection platform with Raft consensus, a replicated key-value store, bearer-token auth and Prometheus metrics. TypeScript, Vitest, GitHub Actions |
-| **API Test Suite** | 30 automated tests for a REST API covering CRUD, filtering, schema checks, negative and edge cases. Python, pytest |
-| [**ai-eval-harness**](https://github.com/hashesgenb65-dev/ai-eval-harness) | Scores AI responses on accuracy, format, length, forbidden content and consistency; produces failure-tagged reports (26 unit tests) |
-| **Net Diagnostics** | CLI that checks DNS, ports, latency, HTTP and TLS, and explains failures in plain English (33 tests). Python |
-| [**sql-data-analysis**](https://github.com/hashesgenb65-dev/sql-data-analysis) | 10 SQL queries (CTEs, window functions, SLA analysis) on a synthetic IT help-desk dataset, with data-quality checks and 24 tests |
+Still finding more. Public bug bounty profile: [HackenProof @hashes00](https://hackenproof.com/hackers/hashes00)
 
 <img src="./divider.svg" alt="" width="100%"/>
 
-### 🛠️ Toolbox
+### 🚀 `projects/`
+<table align="center">
+  <tr>
+    <td width="50%"><a href="https://github.com/hashesgenb65-dev/ai-eval-harness"><img src="./card-ai-eval-harness.svg" alt="ai-eval-harness (Python): scores AI responses on accuracy, format, length, forbidden content and consistency; 26 unit tests" width="100%"/></a></td>
+    <td width="50%"><a href="https://github.com/hashesgenb65-dev/api-test-suite"><img src="./card-api-test-suite.svg" alt="api-test-suite (Python): 30 automated REST API tests with pytest and GitHub Actions CI" width="100%"/></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/hashesgenb65-dev/nexuspulse-core"><img src="./card-nexuspulse-core.svg" alt="nexuspulse-core (TypeScript): real-time telemetry and anomaly detection with Raft consensus and a replicated key-value store" width="100%"/></a></td>
+    <td width="50%"><a href="https://github.com/Zanop-Technologies/zanop-desktop-os"><img src="./card-zanop-os.svg" alt="zanop-os (C++): open-source x86-64 kernel and desktop OS; built Wi-Fi management and fixed input and Wi-Fi status bugs" width="100%"/></a></td>
+  </tr>
+</table>
+
+Also: **Net Diagnostics** (Python CLI that checks DNS, ports, latency, HTTP and TLS and explains failures in plain English, 33 tests) · [**sql-data-analysis**](https://github.com/hashesgenb65-dev/sql-data-analysis) (10 SQL queries on a synthetic help-desk dataset, 24 tests) · Zanop OS repos: [**zanop-kernel**](https://github.com/Zanop-Technologies/zanop-kernel) and [**zanop-desktop-os**](https://github.com/Zanop-Technologies/zanop-desktop-os)
+
+<img src="./divider.svg" alt="" width="100%"/>
+
+### 🛠️ `toolbox`
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
@@ -73,16 +78,17 @@ I am an **engineer** who likes testing things until they break, then writing cle
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
 </p>
 
-### 🎯 Focus areas
+### 🎯 `focus`
 <p align="center">
   <img src="./skills.svg" alt="Focus areas: AI model evaluation, functional and regression testing, network and web security, web development, cybersecurity and quality engineering, vulnerability assessment and penetration testing" width="100%"/>
 </p>
 
 <img src="./divider.svg" alt="" width="100%"/>
 
-### 📫 Reach me
-- [Email](mailto:hashesgenb65@gmail.com)
-  
-- [Discord](https://discord.gg/ywCMkZVn)
+### 📫 `contact`
+- 📧 [Email](mailto:hashesgenb65@gmail.com)
+- 💬 [Discord](https://discord.gg/ywCMkZVn)
+- 💼 [LinkedIn](https://www.linkedin.com/in/edward-dz-11a0a6434)
+- 🐛 [HackenProof](https://hackenproof.com/hackers/hashes00)
 
 <img src="./footer.svg" alt="" width="100%"/>
