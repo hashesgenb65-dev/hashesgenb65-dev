@@ -14,14 +14,6 @@
   <img src="https://img.shields.io/badge/security%20researcher-108%20reports%20accepted-ff2e93?style=for-the-badge&labelColor=0f0c29" alt="security researcher, 108 reports accepted"/>
 </p>
 
-<p align="center">
-  <img src="./ticker.svg" alt="Python, TypeScript, JavaScript, C++, SQL, pytest, Vitest, GitHub Actions, AWS, Linux, Git, TCP/IP, DNS, TLS" width="100%"/>
-</p>
-
-<p align="center">
-  <img src="./editor.svg" alt="hashes.py: a Python class describing hashes, a software engineer, AI quality and QA specialist and security researcher with 108 accepted reports, 200+ vulnerabilities reported and 55 fixes, open to work" width="100%"/>
-</p>
-
 <img src="./divider.svg" alt="" width="100%"/>
 
 ### 👋 `about`
@@ -35,15 +27,6 @@ now:
   - Building AI evaluation tooling, API test suites and distributed systems
 open_to: [remote, freelance, full-time, part-time]
 ```
-
-<img src="./divider.svg" alt="" width="100%"/>
-
-### 🛡️ `security.stats`
-<p align="center">
-  <img src="./security.svg" alt="Vulnerability disclosure since 2022: 200+ vulnerabilities reported, 108 accepted, 55 fixes. Accepted by severity: 13 critical, 19 high, 29 medium, 47 low. Across bug bounty platforms, GitHub advisories and private programs." width="100%"/>
-</p>
-
-Still finding more. Public bug bounty profile: [HackenProof @hashes00](https://hackenproof.com/hackers/hashes00)
 
 <img src="./divider.svg" alt="" width="100%"/>
 
@@ -88,7 +71,5 @@ Also: **Net Diagnostics** (Python CLI that checks DNS, ports, latency, HTTP and 
 ### 📫 `contact`
 - 📧 [Email](mailto:hashesgenb65@gmail.com)
 - 💬 [Discord](https://discord.gg/ywCMkZVn)
-- 💼 [LinkedIn](https://www.linkedin.com/in/edward-dz-11a0a6434)
-- 🐛 [HackenProof](https://hackenproof.com/hackers/hashes00)
 
 <img src="./footer.svg" alt="" width="100%"/>
