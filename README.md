@@ -23,7 +23,7 @@ I am an **engineer** who likes testing things until they break, then writing cle
 now:
   - Evaluating AI model outputs for accuracy and instruction-following
   - Hunting vulnerabilities: 108 accepted, 200+ reported, 55 fixes and counting
-  - Contributing to zanop-kernel and zanop-desktop-os
+  - Contributing to zanop-kernel and zanop-desktop-os: boot splash, desktop pins, Files and Notes search, lower-case text everywhere
   - Building AI evaluation tooling, API test suites and distributed systems
 open_to: [remote, freelance, full-time, part-time]
 ```
@@ -38,7 +38,7 @@ open_to: [remote, freelance, full-time, part-time]
   </tr>
   <tr>
     <td width="50%"><a href="https://github.com/hashesgenb65-dev/nexuspulse-core"><img src="./card-nexuspulse-core.svg" alt="nexuspulse-core (TypeScript): real-time telemetry and anomaly detection with Raft consensus and a replicated key-value store" width="100%"/></a></td>
-    <td width="50%"><a href="https://github.com/Zanop-Technologies/zanop-desktop-os"><img src="./card-zanop-os.svg" alt="zanop-os (C++): open-source x86-64 kernel and desktop OS; built Wi-Fi management and fixed input and Wi-Fi status bugs" width="100%"/></a></td>
+    <td width="50%"><a href="https://github.com/Zanop-Technologies/zanop-desktop-os"><img src="./card-zanop-os.svg" alt="zanop-os (C++): open-source x86-64 kernel and desktop OS; built Wi-Fi management, boot splash, desktop pins, file search and full lower-case text; fixed boot, input and Wi-Fi status bugs" width="100%"/></a></td>
   </tr>
 </table>
 
